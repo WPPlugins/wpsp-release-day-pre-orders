@@ -1,0 +1,7 @@
+.wpsp-release-day-pre-orders-notice {
+	margin: 0 0 1em;
+	padding: 0.5em 0.75em;
+	border-left: 3px solid currentColor;
+	background: rgba(0, 0, 0, 0.04);
+	font-weight: 600;
+}

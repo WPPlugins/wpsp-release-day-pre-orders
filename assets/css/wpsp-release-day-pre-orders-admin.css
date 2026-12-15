@@ -1,0 +1,105 @@
+/**
+ * WPSP Release Day Pre-Orders — admin page styles.
+ *
+ * @package WPSPReleaseDayPreOrders
+ */
+
+/* Branded header — product icon + title, above the tabs. */
+.wpsp-release-day-pre-orders-settings-header {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	margin: 16px 0 4px;
+}
+
+.wpsp-release-day-pre-orders-settings-header__icon {
+	width: 44px;
+	height: 44px;
+	border-radius: 10px;
+	flex-shrink: 0;
+}
+
+.wpsp-release-day-pre-orders-settings-header__title {
+	margin: 0;
+}
+
+.wpsp-release-day-pre-orders-upgrade-banner {
+	background: #fff3cd;
+	border-left: 4px solid #ffc107;
+	padding: 10px 16px;
+	margin: 12px 0;
+	border-radius: 6px;
+}
+
+/*
+ * Settings panel — the bordered card wrapping the tabs and their content.
+ * Uses this ecosystem's established Free-tier card/tab chrome (same card,
+ * tab shape, spacing, and neutral WordPress-admin-blue accent as the
+ * other five Free plugins here) rather than mirroring WPSP Release Day Pre-Orders Pro's
+ * own settings page directly — that page currently has no equivalent card
+ * styling of its own (see this plugin's CLAUDE.md for the full note).
+ */
+.wpsp-release-day-pre-orders-settings-panel {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	box-shadow: 0 1px 2px rgba( 0, 0, 0, 0.04 );
+	margin-top: 16px;
+	overflow: hidden;
+}
+
+.wpsp-release-day-pre-orders-settings-panel .nav-tab-wrapper {
+	margin: 0;
+	padding: 10px 10px 0;
+	border-bottom: 1px solid #dcdcde;
+	background: #f6f7f7;
+}
+
+.wpsp-release-day-pre-orders-settings-panel .nav-tab {
+	border: 1px solid #dcdcde;
+	border-bottom: none;
+	border-radius: 6px 6px 0 0;
+	background: #eef0f1;
+	color: #50575e;
+	margin-right: 4px;
+	margin-bottom: 0;
+	padding: 8px 16px;
+	transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.wpsp-release-day-pre-orders-settings-panel .nav-tab:hover {
+	background: #fff;
+	color: #2271b1;
+}
+
+.wpsp-release-day-pre-orders-settings-panel .nav-tab-active,
+.wpsp-release-day-pre-orders-settings-panel .nav-tab-active:hover {
+	background: #fff;
+	border-color: #dcdcde;
+	color: #2271b1;
+	position: relative;
+	top: 1px;
+}
+
+.wpsp-release-day-pre-orders-settings-panel .wpsp-release-day-pre-orders-settings-panel__content {
+	padding: 24px 24px 20px;
+}
+
+.wpsp-release-day-pre-orders-settings-panel .form-table th {
+	padding-left: 0;
+}
+
+.wpsp-release-day-pre-orders-settings-panel .form-table input[type="text"] {
+	border-radius: 6px;
+	border-color: #c3c4c7;
+}
+
+.wpsp-release-day-pre-orders-settings-panel .form-table input:focus {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+.wpsp-release-day-pre-orders-settings-panel .button,
+.wpsp-release-day-pre-orders-settings-panel .button-secondary {
+	border-radius: 6px;
+}
